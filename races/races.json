@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-07-10",
+  "updated": "2026-12-18",
   "races": [
     {
       "id": "sydney-marathon",
@@ -9,7 +9,7 @@
       "country": "Australia",
       "flag": "🇦🇺",
       "distanceKm": 42.2,
-      "date": "2026-08-30",
+      "date": "2027-08-29",
       "website": "https://www.tcssydneymarathon.com/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/sydney-marathon.jpg"
     },
@@ -20,7 +20,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 21.1,
-      "date": "2026-09-06",
+      "date": "2027-09-05",
       "website": "https://www.londonmarathonevents.co.uk/big-half",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/big-half.jpg"
     },
@@ -31,7 +31,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 21.1,
-      "date": "2026-09-13",
+      "date": "2027-09-12",
       "website": "https://www.greatrun.org/events/great-north-run/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/great-north-run.jpg"
     },
@@ -42,7 +42,7 @@
       "country": "Denmark",
       "flag": "🇩🇰",
       "distanceKm": 21.1,
-      "date": "2026-09-20",
+      "date": "2027-09-19",
       "website": "https://cphhalf.dk/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/copenhagen-half.jpg"
     },
@@ -53,8 +53,8 @@
       "country": "Germany",
       "flag": "🇩🇪",
       "distanceKm": 42.2,
-      "date": "2026-09-27",
-      "website": "https://www.bmw-berlin-marathon.com/",
+      "date": "2027-09-26",
+      "website": "https://generali-berlin-marathon.com/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/berlin-marathon.jpg"
     },
     {
@@ -64,7 +64,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 10.0,
-      "date": "2026-09-27",
+      "date": "2027-09-26",
       "website": "https://www.londonmarathonevents.co.uk/london-10000",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/london-10000.jpg"
     },
@@ -75,7 +75,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 21.1,
-      "date": "2026-10-04",
+      "date": "2027-10-03",
       "website": "https://www.cardiffhalfmarathon.co.uk/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/cardiff-half.jpg"
     },
@@ -86,7 +86,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 21.1,
-      "date": "2026-10-04",
+      "date": "2027-10-03",
       "website": "https://www.greatrun.org/events/great-scottish-run/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/great-scottish-run.jpg"
     },
@@ -97,7 +97,7 @@
       "country": "USA",
       "flag": "🇺🇸",
       "distanceKm": 42.2,
-      "date": "2026-10-11",
+      "date": "2027-10-10",
       "website": "https://www.chicagomarathon.com/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/chicago-marathon.jpg"
     },
@@ -108,7 +108,7 @@
       "country": "UK",
       "flag": "🇬🇧",
       "distanceKm": 21.1,
-      "date": "2026-10-11",
+      "date": "2027-10-10",
       "website": "https://www.royalparkshalf.com/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/royal-parks-half.jpg"
     },
@@ -119,8 +119,8 @@
       "country": "Netherlands",
       "flag": "🇳🇱",
       "distanceKm": 42.2,
-      "date": "2026-10-18",
-      "website": "https://www.tcsamsterdammarathon.eu/",
+      "date": "2027-10-31",
+      "website": "https://www.tcsamsterdammarathon.nl/en/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/amsterdam-marathon.jpg"
     },
     {
@@ -130,7 +130,7 @@
       "country": "Ireland",
       "flag": "🇮🇪",
       "distanceKm": 42.2,
-      "date": "2026-10-25",
+      "date": "2027-10-24",
       "website": "https://irishlifedublinmarathon.ie/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/dublin-marathon.jpg"
     },
@@ -141,7 +141,7 @@
       "country": "USA",
       "flag": "🇺🇸",
       "distanceKm": 42.2,
-      "date": "2026-10-25",
+      "date": "2027-10-31",
       "website": "https://www.marinemarathon.com/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/marine-corps-marathon.jpg"
     },
@@ -152,7 +152,7 @@
       "country": "USA",
       "flag": "🇺🇸",
       "distanceKm": 42.2,
-      "date": "2026-11-01",
+      "date": "2027-11-07",
       "website": "https://www.nyrr.org/tcsnycmarathon",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/nyc-marathon.jpg"
     },
@@ -163,7 +163,7 @@
       "country": "Greece",
       "flag": "🇬🇷",
       "distanceKm": 42.2,
-      "date": "2026-11-08",
+      "date": "2027-11-14",
       "website": "https://www.athensauthenticmarathon.gr/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/athens-marathon.jpg"
     },
@@ -185,7 +185,7 @@
       "country": "Spain",
       "flag": "🇪🇸",
       "distanceKm": 42.2,
-      "date": "2026-12-06",
+      "date": "2027-12-05",
       "website": "https://www.valenciaciudaddelrunning.com/en/marathon/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/valencia-marathon.jpg"
     },
@@ -196,7 +196,7 @@
       "country": "USA",
       "flag": "🇺🇸",
       "distanceKm": 42.2,
-      "date": "2026-12-13",
+      "date": "2027-12-12",
       "website": "https://www.honolulumarathon.org/",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/honolulu-marathon.jpg"
     },
@@ -430,6 +430,46 @@
       "date": "2027-07-04",
       "website": "https://www.atlantatrackclub.org/peachtree",
       "thumbnail": "https://raw.githubusercontent.com/TeamDzX/runfindr-assets/main/races/thumbs/peachtree-road-race.jpg"
+    },
+    {
+      "id": "tatton-park-5k",
+      "name": "Tatton Park 5K",
+      "city": "Knutsford",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "distanceKm": 5.0,
+      "date": "2027-04-17",
+      "website": "https://www.runthrough.co.uk/event/tatton-park-5k-10k-april-2027"
+    },
+    {
+      "id": "chase-the-sun-hyde-park",
+      "name": "Chase the Sun Hyde Park 5K",
+      "city": "London",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "distanceKm": 5.0,
+      "date": "2027-04-28",
+      "website": "https://www.runthrough.co.uk/event/chase-the-sun-hyde-park-5k-10k-april-2027"
+    },
+    {
+      "id": "race-for-life-glasgow",
+      "name": "Race for Life Glasgow 5K",
+      "city": "Glasgow",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "distanceKm": 5.0,
+      "date": "2027-05-16",
+      "website": "https://raceforlife.cancerresearchuk.org/find-an-event/glasgow-green-5k-2027-05-16-1000"
+    },
+    {
+      "id": "edinburgh-5k",
+      "name": "Edinburgh Marathon Festival 5K",
+      "city": "Edinburgh",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "distanceKm": 5.0,
+      "date": "2027-05-29",
+      "website": "https://www.edinburghmarathon.com/5k"
     }
   ]
 }
